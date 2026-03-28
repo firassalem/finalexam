@@ -1,0 +1,17 @@
+# Flutter
+build/
+
+coverage/
+.gradle/
+
+# Android / iOS
+/android/.gradle
+/android/app/build
+/ios/Pods/
+/ios/.symlinks/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
